@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAU AVC Workshop</title>
+<meta name="claude:search" content="An event page for a one-day, hands-on robotics workshop for teams in a college autonomous vehicle challenge. Visitors read the date, place, schedule, the four parts of the robot they learn to build, and how to register. It looks like a printed event poster in deep blue and gold with an illustrated tabletop course of colored buckets, balls and a small robot car.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a university event page, friendly and precise
+   IDEA the printed program for a robot competition day
+   PICTURE the tabletop course: four colored buckets, center hoop of balls, ramp, and the mini robot with arm and camera
+   COLOUR SAU blue (PMS 293) field, white, SAU gold (PMS 109) accent, the four ball colors only in the pictures
+   TYPE Archivo expanded 800 for display, Archivo 400 for text
+   LAYOUT title and facts across the top of a blue band, course picture full width beneath; sections below in two columns, stacked on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08122e);--ink:light-dark(#121a33,#e9edf8);--soft:light-dark(#4a5470,#aab3cc);--blue:#003da5;--gold:#ffd100;--line:light-dark(#dfe4ef,#22305a);--card:light-dark(#f4f6fb,#101b40)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%}
+h1,h2,h3{font-stretch:118%;font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:18px}
+h3{font-size:20px;margin-bottom:6px}
+a{color:inherit}
+.band{padding-block:clamp(32px,4.5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{background:var(--blue);color:#fff;padding:10px max(5vw,16px);position:sticky;top:0;z-index:5}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;line-height:1.15}
+.brand img{height:42px;width:auto;display:block}
+.brand small{display:block;font-size:13px;color:#dbe4ff}
+.brand b{font-weight:800;font-stretch:118%;font-size:17px}
+.nav a{text-decoration:none;font-size:15px;opacity:.92}
+.nav a:hover,.nav a:focus-visible{opacity:1;text-decoration:underline}
+.nav .cta{background:var(--gold);color:#121a33;padding:8px 14px;border-radius:6px;font-weight:700;opacity:1}
+</style>
+<nav class="nav"><div class="wrap">
+<span class="brand"><img src="sau-logo.webp" alt="SAU" width="81" height="42" onerror="this.remove()"><span><small>Southern Arkansas University</small><b>AVC Workshop</b></span></span>
+<a href="#about">About</a><a href="#build">What you learn</a><a href="#schedule">Schedule</a><a href="#register" class="cta">Register</a>
+</div></nav>
+
+<style>
+.hero{background:var(--blue);color:#fff;padding-bottom:0}
+.hero h1{font-size:clamp(40px,6.4vw,76px);max-width:14ch}
+.lede{font-size:clamp(17px,1.6vw,20px);max-width:60ch;margin:16px 0 26px;color:#dbe4ff}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:14px;margin:0 0 28px;padding:0;list-style:none}
+.facts li{border-top:3px solid var(--gold);padding-top:10px}
+.facts b{display:block;font-size:19px;font-stretch:112%}
+.facts span{color:#c9d5f7;font-size:15px}
+.scene{display:block;width:100%;height:clamp(220px,32vw,400px)}
+</style>
+<header class="band hero"><div class="wrap">
+<h1>2027 AVC Workshop at SAU</h1>
+<p class="lede">Learn, step by step, how to build a small robot that finds a colored ball, picks it up, and drops it in a bucket. Each team receives a mini robot car kit to work with during the day.</p>
+<ul class="facts">
+<li><b>Saturday, January 30, 2027</b><span>11:00 a.m. to 3:00 p.m., check-in opens at 10:30</span></li>
+<li><b>Engineering Building, Room 124</b><span>Southern Arkansas University, Magnolia</span></li>
+<li><b>Lunch provided</b><span>With a talk by SAU graduate Brandon Ravenscraft</span></li>
+</ul>
+</div>
+<svg class="scene" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A small robot car with an arm and camera carries a red ball toward the red bucket, past a ramp and a hoop holding the other colored balls">
+<defs>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a50b8"/><stop offset="1" stop-color="#002f80"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cfd6e4"/><stop offset="1" stop-color="#8f9ab3"/></linearGradient>
+<g id="bucket"><path d="M-46 -96 L46 -96 L36 0 L-36 0 Z" fill="currentColor"/><path d="M8 -96 L46 -96 L36 0 L14 0 Z" fill="#000" opacity=".18"/><ellipse cx="0" cy="-96" rx="46" ry="11" fill="currentColor"/><ellipse cx="0" cy="-96" rx="38" ry="7" fill="#000" opacity=".35"/><path d="M-44 -86 Q0 -150 44 -86" fill="none" stroke="#e8ecf5" stroke-width="3"/><ellipse cx="0" cy="2" rx="40" ry="8" fill="#000" opacity=".22"/></g>
+<g id="ball"><circle r="17" fill="currentColor"/><path d="M0 -17 A17 17 0 0 1 0 17 Z" fill="#000" opacity=".15"/><circle cx="-6" cy="-6" r="5" fill="#fff" opacity=".45"/></g>
+</defs>
+<rect width="1200" height="400" fill="url(#floor)"/>
+<path d="M0 130 L1200 130" stroke="#3b66c7" stroke-width="2" opacity=".6"/>
+<g stroke="#2a58bb" stroke-width="1.5" opacity=".5"><path d="M150 130 L-60 400"/><path d="M450 130 L380 400"/><path d="M750 130 L820 400"/><path d="M1050 130 L1260 400"/></g>
+<g transform="translate(150 210)" color="#e8463a"><use href="#bucket"/></g>
+<g transform="translate(1060 215)" color="#f4c430"><use href="#bucket"/></g>
+<g transform="translate(240 360)" color="#2f7de1"><use href="#bucket"/></g>
+<g transform="translate(990 372)" color="#2fa35c"><use href="#bucket"/></g>
+<g transform="translate(620 250)">
+<ellipse cx="0" cy="0" rx="118" ry="30" fill="#000" opacity=".2"/>
+<ellipse cx="0" cy="-6" rx="112" ry="27" fill="none" stroke="#f3f5fb" stroke-width="8"/>
+<g transform="translate(-40 -16)" color="#f4c430"><use href="#ball"/></g>
+<g transform="translate(6 -24)" color="#2f7de1"><use href="#ball"/></g>
+<g transform="translate(46 -12)" color="#2fa35c"><use href="#ball"/></g>
+</g>
+<g transform="translate(880 190)">
+<path d="M-90 0 L90 0 L90 -8 L-90 -46 Z" fill="#d9b07a"/><path d="M-90 -46 L90 -8 L90 0 L-90 0 Z" fill="#b98d55" opacity=".5"/>
+<rect x="64" y="-30" width="26" height="30" fill="#9aa3b6"/><rect x="38" y="-22" width="26" height="22" fill="#b6bdcc"/>
+</g>
+<path d="M560 236 C470 270 360 250 260 222" fill="none" stroke="#ffd100" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+<g transform="translate(440 300)">
+<ellipse cx="0" cy="40" rx="110" ry="16" fill="#000" opacity=".28"/>
+<rect x="-92" y="-14" width="184" height="48" rx="10" fill="#f3f5fb"/><rect x="-92" y="12" width="184" height="22" rx="6" fill="#c4cbdb"/>
+<rect x="-70" y="-6" width="56" height="26" rx="3" fill="#0f7a66"/><circle cx="-60" cy="2" r="2.5" fill="#ffd100"/>
+<g fill="#1e2433"><circle cx="-60" cy="38" r="22"/><circle cx="62" cy="38" r="22"/></g>
+<g fill="url(#metal)"><circle cx="-60" cy="38" r="9"/><circle cx="62" cy="38" r="9"/></g>
+<rect x="30" y="-58" width="8" height="46" fill="#8f9ab3"/>
+<rect x="18" y="-82" width="34" height="26" rx="3" fill="#1e2433"/><circle cx="18" cy="-69" r="8" fill="#3c4560"/><circle cx="18" cy="-69" r="4" fill="#9fd3ff"/>
+<path d="M-30 -14 L-82 -64 L-136 -46" fill="none" stroke="#ffd100" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="-30" cy="-14" r="9" fill="#1e2433"/><circle cx="-82" cy="-64" r="8" fill="#1e2433"/>
+<path d="M-136 -46 L-150 -30 M-136 -46 L-124 -28" stroke="#1e2433" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(-138 -16)" color="#e8463a"><use href="#ball"/></g>
+</g>
+</svg>
+</header>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:start}
+.who{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.who li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.who b{display:block}
+.who span{color:var(--soft);font-size:15px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="band"><div class="wrap two">
+<div>
+<h2>Meet the other teams before April</h2>
+<p>SAU is hosting this year's AVC workshop. It gives teams from across Arkansas a day to compare ideas, ask questions about the 2027 rules, and practice the pieces of this year's task: finding the colored balls, picking them up, and placing each one in its matching bucket.</p>
+<p>The start time is set late in the morning so teams driving in from other campuses can make it comfortably. New members get the most out of the hands-on sessions, and experienced members can help their teams wire and code the robot.</p>
+</div>
+<ul class="who">
+<li><b>Who should come</b><span>Students on 2027 AVC teams, new and returning, and their faculty mentors</span></li>
+<li><b>What to bring</b><span>Nothing. The classroom has computers; bring a laptop only if you prefer your own</span></li>
+</ul>
+</div></section>
+
+<style>
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.mods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:8px}
+.mod{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px}
+.mod svg{display:block;width:100%;height:100px;margin-bottom:12px}
+.mod p{margin:0;color:var(--soft)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:#121a33;background:var(--gold);border-radius:4px;padding:2px 8px;margin-bottom:8px}
+@media(max-width:1000px){.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.mods{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="build" class="band alt"><div class="wrap">
+<h2>Four parts, taught step by step</h2>
+<p style="max-width:64ch;margin-top:0">We walk through each part together, with wiring diagrams and example code that runs as is. By the last session the parts work together as one robot.</p>
+<div class="mods">
+<article class="mod">
+<svg viewBox="0 0 240 100" role="img" aria-label="Robot car base with two wheels"><rect x="40" y="32" width="160" height="36" rx="8" fill="#003da5"/><rect x="60" y="40" width="44" height="20" rx="2" fill="#0f7a66"/><circle cx="72" cy="74" r="18" fill="#1e2433"/><circle cx="170" cy="74" r="18" fill="#1e2433"/><circle cx="72" cy="74" r="7" fill="#cfd6e4"/><circle cx="170" cy="74" r="7" fill="#cfd6e4"/></svg>
+<span class="tag">Part 1</span><h3>Drive the car</h3>
+<p>Connect the DC motors to the Arduino and drive the car forward, back, and around turns.</p>
+</article>
+<article class="mod">
+<svg viewBox="0 0 240 100" role="img" aria-label="Servo arm holding a ball"><rect x="30" y="80" width="90" height="12" rx="3" fill="#003da5"/><path d="M75 80 L120 34 L178 48" fill="none" stroke="#e0a800" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="75" cy="80" r="9" fill="#1e2433"/><circle cx="120" cy="34" r="8" fill="#1e2433"/><circle cx="190" cy="68" r="16" fill="#e8463a"/></svg>
+<span class="tag">Part 2</span><h3>Robotic arm</h3>
+<p>Plug in the servos and find the angles that open the claw, grab the ball, and lift it.</p>
+</article>
+<article class="mod">
+<svg viewBox="0 0 240 100" role="img" aria-label="Camera board looking at colored balls"><rect x="34" y="26" width="62" height="48" rx="4" fill="#1e2433"/><circle cx="65" cy="50" r="14" fill="#3c4560"/><circle cx="65" cy="50" r="7" fill="#9fd3ff"/><path d="M100 50 L210 18 M100 50 L210 82" stroke="#e0a800" stroke-width="2" stroke-dasharray="4 6"/><circle cx="184" cy="36" r="11" fill="#2f7de1"/><circle cx="196" cy="66" r="11" fill="#2fa35c"/><circle cx="170" cy="58" r="11" fill="#e8463a"/></svg>
+<span class="tag">Part 3</span><h3>Camera</h3>
+<p>Set up the ESP32-CAM, tune it to tell the ball colors apart, and send what it sees to the Arduino.</p>
+</article>
+<article class="mod">
+<svg viewBox="0 0 240 100" role="img" aria-label="Robot car carrying a ball toward a cup"><rect x="20" y="46" width="96" height="26" rx="6" fill="#003da5"/><circle cx="40" cy="76" r="12" fill="#1e2433"/><circle cx="96" cy="76" r="12" fill="#1e2433"/><path d="M106 48 L134 30 L150 44" fill="none" stroke="#e0a800" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="154" cy="54" r="11" fill="#f4c430"/><path d="M178 40 L214 40 L208 88 L184 88 Z" fill="#e8463a"/><path d="M164 60 C170 50 176 46 186 44" fill="none" stroke="#e0a800" stroke-width="2" stroke-dasharray="3 5"/></svg>
+<span class="tag">Part 4</span><h3>Pick and place</h3>
+<p>Put the three parts together with a ready-made program: the car finds a ball, picks it up, and drops it in the matching cup.</p>
+</article>
+</div>
+</div></section>
+
+<style>
+.sched{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.sched li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.sched time{font-weight:800;font-stretch:115%;font-size:18px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sched b{display:block}
+.sched span{color:var(--soft);font-size:15px}
+@media(max-width:520px){.sched li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="schedule" class="band"><div class="wrap two">
+<div>
+<h2>Schedule</h2>
+<p>Times are planned and may shift by a few minutes on the day.</p>
+</div>
+<ol class="sched">
+<li><time>10:30 a.m.</time><div><b>Check-in opens</b><span>Coffee and light snacks</span></div></li>
+<li><time>11:00 a.m.</time><div><b>Welcome and overview</b></div></li>
+<li><time>11:10 a.m.</time><div><b>Part 1: Drive the car</b><span>Motors and Arduino control</span></div></li>
+<li><time>11:45 a.m.</time><div><b>Part 2: Robotic arm</b><span>Servo angles for grab and lift</span></div></li>
+<li><time>12:20 p.m.</time><div><b>Lunch and talk</b><span>Brandon Ravenscraft, SAU graduate and former AVC team member</span></div></li>
+<li><time>1:00 p.m.</time><div><b>Part 3: Camera</b><span>ESP32-CAM setup and color tuning</span></div></li>
+<li><time>1:50 p.m.</time><div><b>Part 4: Pick and place</b><span>The three parts working together</span></div></li>
+<li><time>2:50 p.m.</time><div><b>Wrap-up and questions</b></div></li>
+</ol>
+</div></section>
+
+<style>
+.reg{background:var(--blue);color:#fff}
+.reg .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.reg p{color:#dbe4ff;margin:0 0 12px}
+.box{background:#fff;color:#121a33;border-radius:12px;padding:22px}
+.btn{display:inline-block;background:var(--gold);color:#121a33;font-weight:800;text-decoration:none;padding:12px 18px;border-radius:8px;min-height:44px}
+.btn[aria-disabled=true]{background:#e6e9f0;color:#4a5470}
+.box p{color:#4a5470;margin:12px 0 0;font-size:15px}
+.contact{border-top:1px solid #dfe4ef;margin-top:16px;padding-top:12px;font-size:15px}
+.contact a{color:#003da5;font-weight:700}
+@media(max-width:760px){.reg .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="register" class="band reg"><div class="wrap">
+<div>
+<h2>Register by January 21, 2027</h2>
+<p>One person registers for the whole team, usually the faculty mentor or a student team lead, so we can plan lunch and seating.</p>
+<p>Parking information and a campus map come with your confirmation.</p>
+<p>We will take photos during the workshop. At check-in, each person marks on the sign-in sheet whether we may use photos that include them.</p>
+</div>
+<div class="box">
+<a id="formlink" class="btn" href="#register" aria-disabled="true">Registration form opens soon</a>
+<p>The form asks for a contact person, your university, the number and names of people coming, and any dietary needs.</p>
+<div class="contact">Questions: Weiqiang Dong, Department of Engineering and Physics<br><a href="mailto:wdong@saumag.edu">wdong@saumag.edu</a> &middot; (870) 235-4892</div>
+</div>
+</div></section>
+
+<style>
+.foot{font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+</style>
+<footer class="band foot"><div class="wrap">
+<span>Hosted by the Department of Engineering and Physics, Southern Arkansas University, Magnolia, Arkansas.</span>
+<span>Supported by the NASA-funded Arkansas Space Grant Consortium.</span>
+</div></footer>
+
+<script>
+{
+  // Paste the Google Form's share link here, for example "https://forms.gle/AbCdEf123".
+  const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSf5qpywUBvIkC9AwgyQxe7sEbiv6yiRvRO5rfa1NQDw4TwL_A/viewform";
+  const a = document.getElementById('formlink');
+  if (FORM_URL) {
+    a.href = FORM_URL;
+    a.textContent = 'Register on Google Forms';
+    a.removeAttribute('aria-disabled');
+    a.target = '_blank';
+    a.rel = 'noopener';
+  }
+}
+</script>
+</body>
+</html>
